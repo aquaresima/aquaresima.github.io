@@ -13,7 +13,7 @@ I have solid experience in organizing and presenting at scientific events to the
 
 __[Plastiril](../pages/plastiril.html)__ <br>A brief story of the plastic apocalypse.
 
-__[A beautifil computation](../pages/a-beautiful-computation.html)__ <br>Quantum optimization made easy.
+__[A beautiful computation](../pages/a-beautiful-computation.html)__ <br>Quantum optimization made easy.
 
 __[Het Talige Brein blog](http://hettaligebrein.nl)__ <br>
 HTB is the official blog of the Neurobiology of Language department.
@@ -31,18 +31,16 @@ In 2020-2021, The Science Zone association was running a project to teach climat
 
 We thought to use this constraint in a creative way and decided to reach out towards scientists operating in various regions of the planet in support of local, indigenous communities. The result was a collection of interviews on topics related to climate-justice; such as the impact of extractivism for local communities, the relationship between western and traditional knowledge, and why indigenous living styles have low impact on local ecosystems.
 
-You can find the collection of interviews [here](https://www.inventati.org/debris/ws4ej/index.html).
-
 
 
 ## Other Projects
 
-- [Le Stelle di Torre Maura](): Science night with music and poetry. We stared at the north emisphere constellations from the combined perspective of ancient myths and modern astronomy.
+- __Le Stelle di Torre Maura__: Science night with music and poetry. We stared at the northern hemisphere constellations from the combined perspective of ancient myths and modern astronomy.
 
 - [Le dita nella presa](https://www.ondarossa.info/trx/dita-nella-presa) Radio show about technology and its political implications. I co-edited the show in the years 2016-2020. 
 
 
-- [Verlan!]() a short podcast on the French argot realised during a Max Planck Society's course on science communication.
+- __Verlan!__: a short podcast on the French argot realised during a Max Planck Society's course on science communication.
 <audio controls>
 
   <source src="../images/science_comm/VERLAN_mixdown_Mono.mp3" type="audio/mpeg">

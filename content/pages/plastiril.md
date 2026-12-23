@@ -15,7 +15,7 @@ Status: hidden
 
 </div>
 
-![alt text](../images/plastiril2.png "Plastiril")
+![Illustration for the short story Plastiril](../images/science_comm/plastiril2.png "Plastiril")
 
 Luisa jolts awake in the night. From the lower floors, incessant sequences of sharp blows and the cold light of the northern dawn. It's just 5 AM, and Luisa won't fall back asleep. She gets up to check that the door is bolted and collapses to the ground. The medium waves barely cover the dull sounds; distant, mechanical voices announce the naval bulletin and the movements of new formations in the North Atlantic. For two weeks now, the voice of David Bowie has been singing the end of the world in just Five Years. An overly optimistic prediction: the streets of Minsk are flooded, and plastic piles up at the corners of the streets. An open-air dump for other palates.
 

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article>
+  <h1>{{ article.title }}</h1>
+  <p class="meta"><time datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time></p>
+  {{ article.content }}
+</article>
+{% endblock %}

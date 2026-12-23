@@ -1,0 +1,109 @@
+{% set current = page if page is defined else (article if article is defined else none) %}
+{% set is_home = page is defined and page.slug == 'home' %}
+{% set description = current.description if current and current.description is defined else SITEDESCRIPTION %}
+<!DOCTYPE html>
+<html lang="{{ DEFAULT_LANG }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {# The home page is hidden only to keep it out of the menu; it must stay indexable #}
+  {% if current and current.status == 'hidden' and not is_home %}
+  <meta name="robots" content="noindex, nofollow">
+  {% elif ROBOTS %}
+  <meta name="robots" content="{{ ROBOTS }}">
+  {% endif %}
+  <title>{% block title %}{% if page is defined and page.slug != 'home' %}{{ page.title|striptags|e }} – {% elif article is defined %}{{ article.title|striptags|e }} – {% endif %}{{ SITENAME|striptags|e }}{% endblock %}</title>
+  {% if description %}
+  <meta name="description" content="{{ description|striptags|e }}">
+  <meta property="og:description" content="{{ description|striptags|e }}">
+  {% endif %}
+  <meta property="og:title" content="{{ self.title()|striptags|e }}">
+  <meta property="og:type" content="website">
+  {% if SITEURL %}
+  {% set path = current.url if current else output_file|default('') %}
+  {% if path == 'index.html' %}{% set path = '' %}{% endif %}
+  <meta property="og:url" content="{{ SITEURL }}/{{ path|e }}">
+  <meta property="og:image" content="{{ SITEURL }}/images/banner_salpetriere.jpg">
+  <link rel="canonical" href="{{ SITEURL }}/{{ path|e }}">
+  {% endif %}
+  {% if FAVICON %}
+  <link rel="icon" href="{{ FAVICON }}">
+  {% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/style.css">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="{{ SITEURL }}/">{{ SITENAME }}</a>
+      {% if pages %}
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          {% set short_names = {'about-me': 'About', 'curriculum-vitae': 'CV', 'science-communication': 'Outreach'} %}
+          {% for p in pages %}
+          <li><a href="{{ SITEURL }}/{{ p.url }}"{% if page is defined and p.url == page.url %} aria-current="page"{% endif %}>{{ short_names.get(p.slug, p.title) }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endif %}
+    </div>
+  </header>
+
+  <img class="banner{% if is_home %} banner-home{% endif %}" src="{{ SITEURL }}/images/banner_salpetriere.jpg" width="2000" height="672" alt="{% if is_home %}Chapel dome of the Pitié-Salpêtrière hospital, Paris{% endif %}">
+
+  {% set social_names = {'orcid': 'ORCID', 'github': 'GitHub','linkedin': 'LinkedIn'} %}
+  <div class="wrap layout{% if is_home %} layout-home{% endif %}">
+    <main id="main" class="column">
+      {% block content %}{% endblock %}
+    </main>
+
+    <aside class="profile" aria-label="Profile">
+      <img src="{{ SITEURL }}/{{ PROFILE_IMAGE }}" width="480" height="480" alt="Portrait of {{ SITENAME|striptags|e }}">
+      <div>
+        <p class="profile-name">{{ SITENAME }}</p>
+        {% for line in PROFILE_ROLE|default([]) %}
+        <p class="profile-role">{{ line }}</p>
+        {% endfor %}
+        <ul>
+          <li id="profile-email" hidden></li>
+          {% for name, link in SOCIAL %}
+          <li><a href="{{ link }}">{{ social_names.get(name|lower, name|capitalize) }}</a></li>
+          {% endfor %}
+          {% for name, link in LINKS %}
+          <li><a href="{{ link }}">{{ name }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </aside>
+  </div>
+  <script>
+  (function () {
+    // Address assembled in the browser, so it never appears in the page source
+    var item = document.getElementById("profile-email");
+    var link = document.createElement("a");
+    link.href = "mail" + "to:" + ["alessio", "quaresima"].join(".") + String.fromCharCode(64) + ["icm-institute", "org"].join(".");
+    link.textContent = "Email";
+    item.appendChild(link);
+    item.hidden = false;
+  })();
+  </script>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="column">
+        {% if CC_LICENSE %}
+        <p>Content licensed under a <a rel="license" href="https://creativecommons.org/licenses/{{ CC_LICENSE['slug'] }}/{{ CC_LICENSE['version'] }}/">{{ CC_LICENSE['name'] }}</a>.</p>
+        {% endif %}
+      </div>
+    </div>
+  </footer>
+  {% if GOATCOUNTER_CODE %}
+  <script data-goatcounter="https://{{ GOATCOUNTER_CODE|e }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {% endif %}
+</body>
+</html>

@@ -1,7 +1,7 @@
 Title: News
 page_order: 5
 
-- __07/2026__: I was appointed Maître de conférences (Associate Professor) at Sorbonne Université. I will join [Alberto Bacci's lab](https://baccilab.org/) in September 2026.
+- __09/2026__: I started as Maître de conférences (Associate Professor) at Sorbonne Université and P.I. in [Alberto Bacci's lab](https://baccilab.org/) at the Paris Brain Institute (ICM).
 
 - __18/03/2026__: Invited seminar at the [Computational Brain & Behavior Coimbra](https://www.comp-neuro.org/) (Renato Duarte's lab) on data-driven optimization of biophysical models.
 

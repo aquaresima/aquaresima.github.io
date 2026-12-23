@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% if page.slug == 'home' %}
+<h1 class="visually-hidden">{{ SITENAME }}</h1>
+{% else %}
+<h1>{{ page.title }}</h1>
+{% endif %}
+{{ page.content }}
+{% endblock %}

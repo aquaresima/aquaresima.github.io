@@ -8,15 +8,16 @@ sys.path.append(os.curdir)
 from pelicanconf import *
 
 # If your site is available via HTTPS, make sure SITEURL begins with https://
-SITEURL = "aquaresima.github.io"
+SITEURL = "https://aquaresima.github.io"
 RELATIVE_URLS = False
 
 FEED_ALL_ATOM = "feeds/all.atom.xml"
 CATEGORY_FEED_ATOM = "feeds/{slug}.atom.xml"
 
-DELETE_OUTPUT_DIRECTORY = True
+# Keep False: output/vodkalaterra has no source in content/ and would be lost
+DELETE_OUTPUT_DIRECTORY = False
 
-# Following items are often useful when publishing
-
-# DISQUS_SITENAME = ""
-# GOOGLE_ANALYTICS = ""
+# Visitor counts without cookies (https://www.goatcounter.com).
+# Use the "yourcode" part of yourcode.goatcounter.com; empty means no analytics.
+# Set here, not in pelicanconf.py, so local previews are never counted.
+GOATCOUNTER_CODE = "aquaresima"

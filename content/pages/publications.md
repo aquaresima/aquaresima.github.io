@@ -8,9 +8,9 @@ Nonlinear dendritic integration supports Up-Down states in single neurons. _The 
 Dendrites support the formation and reactivation of sequential memories through Hebbian plasticity. [_bioRxiv 2023.09.26.559322_](https://doi.org/10.1101/2023.09.26.559322)
 
 **Quaresima, A.**, Fitz, H., Duarte, R., Van den Broek, D., Hagoort, P.,
-& Petersson, K. M. (2022). The Tripod neuron: A minimal structural
+& Petersson, K. M. (2023). The Tripod neuron: A minimal structural
 reduction of the dendritic tree. _The Journal of Physiology_, 601(15),
-3007-3437. [doi:10.1113/JP283399](https://doi.org/doi:10.1113/JP283399).
+3265-3295. [doi:10.1113/JP283399](https://doi.org/10.1113/JP283399).
 
 
 **Quaresima, A.**. (2024). A Bridge Not Too Far: Neurobiological causal models of word recognition. _Radboud University, Nijmegen_ [ISBN: 978-94-92910-61-5](https://repository.ubn.ru.nl/handle/2066/307904). 
@@ -56,7 +56,7 @@ of word memories as cell assemblies. _15th Annual Meeting of the Society for the
 timescales. _IMPRS Conference 2022, Nijmegen, the Netherlands._
 
 **Quaresima, A.**, Van den Broek, D., Fitz, H., Duarte, R., Hagoort, P.,
-& Petersson, K. M. (2022). The Tripod neuron: a minimal model of dendric
+& Petersson, K. M. (2022). The Tripod neuron: a minimal model of dendritic
 computation. _Dendrites 2022: Dendritic anatomy, molecules and function, Heraklion, Greece._
 
 **Quaresima, A.**, Fitz, H., Duarte, R., Van den Broek, D., Hagoort, P.,

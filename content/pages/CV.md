@@ -3,7 +3,7 @@ page_order: 2
 
 ## Active 
 
-- _Sorbonne Université, Paris, France_ <br> __Maître de conférences (Associate Professor)__ <br> P.I. in [Alberto Bacci's lab](https://baccilab.org/), joining September 2026.
+- _Sorbonne Université, Paris, France_ <br> __Maître de conférences (Associate Professor)__ <br> P.I. in [Alberto Bacci's lab](https://baccilab.org/), Paris Brain Institute (ICM), since September 2026.
 
 - _Nijmegen, the Netherlands_ <br> __Chair of [Bioma Lab](https://www.biomalab.nl)__ <br> Association for development of new materials and artistic imagineries
 
@@ -12,10 +12,10 @@ page_order: 2
 ## Research and Teaching Experience
 
 _Institut de l'Audition, Paris, France_ <br>
-__Postdoc researcher, [Auditory System Dynamics and Multisensorial Processing Lab](https://sites.google.com/bathellier-lab.org/bathellier-lab/home)__ _2024 - 2026_ <br>
-We examine the neuronal mechanisms of auditory short-term memories with simulations of biophysical models and data analysis of brain activity.
+__Postdoc researcher, [Auditory System Dynamics and Multisensorial Processing Lab](https://sites.google.com/bathellier-lab.org/bathellier-lab/home)__ _02/2024 - 08/2026_ <br>
+I examined the neuronal mechanisms of auditory short-term memories with simulations of biophysical models and data analysis of brain activity. Supported by the Pasteur-Roux-Cantarini postdoctoral fellowship (2025).
 
-_Max Planck Insititute for Psycholinguistics, Radboud University, Nijmegen_ <br>
+_Max Planck Institute for Psycholinguistics, Radboud University, Nijmegen_ <br>
 __Ph.D. in Neurobiology of Language__ _2019 - 2024_ <br>
 My research examined the cellular and network dynamics underlying speech comprehension. I used mathematical and computational methods to study biophysical models in word recognition tasks.  
 
@@ -25,7 +25,7 @@ Co-supervision of Bachelor and Master theses on neurobiological models.
 
 _Universidade do Algarve, Faro, Portugal_ <br>
 __Teacher Assistant__ _2022_ <br> 
-Teacher assistant with Karl Magnus Petersson for summer course on Julia Fundamentals at .
+Teacher assistant with Karl Magnus Petersson for the summer course on Julia Fundamentals.
 
 _Elementary and High schools, Rome_ <br>
 __IBSE Science teacher__ _2017 - 2019_ <br>
@@ -33,17 +33,19 @@ School teacher in STEM with Inquiry-Based Scientific Education (IBSE) method.
 
 ## Education and Schools
 
-__Doctor of Philosophy in Psycholinguistics__ <br>
-_Max Planck Insititute for Psycholinguistics, Radboud University, Nijmegen, the Netherlands_
+__Doctor of Philosophy in Psycholinguistics__ _2019 - 2024_ <br>
+_Max Planck Institute for Psycholinguistics, Radboud University, Nijmegen, the Netherlands_
 
-__Master of Physics__ <br> _Theoretical Physics, Università Sapienza, Rome, Italy_
+__Erasmus Master's training in Neurophysics__ _02/2017 - 07/2017_ <br> _MSC lab, Université Paris Diderot, Paris, France_
 
-__Bachelor of Physics__ <br> _Università Sapienza, Rome, Italy_
+__Master of Physics__ _2015 - 2018_ <br> _Theoretical Physics, Università Sapienza, Rome, Italy_
+
+__Bachelor of Physics__ _2011 - 2015_ <br> _Università Sapienza, Rome, Italy_
 
 
 __School on Computational Climate Science__  _ClimateMatch_
 
-__Summer School on Neuron technology__  _SISSA, 
+__Summer School on Neuron technology__  _SISSA, Trieste_
 
 __Summer School on simulation and modeling__ _SISSA, Trieste_
 

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+{# The simple theme's category, tag and author templates override content_title #}
+{% block content_title %}
+<h1>{{ SITENAME }}</h1>
+{% endblock %}
+
+{% if articles_page is defined and articles_page.object_list %}
+<ul class="project-list">
+  {% for article in articles_page.object_list %}
+  <li>
+    <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+    <p><time datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time></p>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% if articles_previous_page or articles_next_page %}
+<p class="pagination">
+  {% if articles_previous_page %}<a href="{{ SITEURL }}/{{ articles_previous_page.url }}">Newer posts</a>{% endif %}
+  {% if articles_next_page %}<a href="{{ SITEURL }}/{{ articles_next_page.url }}">Older posts</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}
