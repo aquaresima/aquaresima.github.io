@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Research – Alessio Quaresima</title>
+  <meta name="description" content="Alessio Quaresima, computational neuroscientist at Sorbonne Université and the Paris Brain Institute. Biophysical models of cortical circuits.">
+  <meta property="og:description" content="Alessio Quaresima, computational neuroscientist at Sorbonne Université and the Paris Brain Institute. Biophysical models of cortical circuits.">
+  <meta property="og:title" content="Research – Alessio Quaresima">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aquaresima.github.io/pages/research.html">
+  <meta property="og:image" content="https://aquaresima.github.io/images/banner_salpetriere.jpg">
+  <link rel="canonical" href="https://aquaresima.github.io/pages/research.html">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://aquaresima.github.io/theme/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="https://aquaresima.github.io/">Alessio Quaresima</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="https://aquaresima.github.io/pages/research.html" aria-current="page">Research</a></li>
+          <li><a href="https://aquaresima.github.io/pages/about-me.html">About</a></li>
+          <li><a href="https://aquaresima.github.io/pages/curriculum-vitae.html">CV</a></li>
+          <li><a href="https://aquaresima.github.io/pages/publications.html">Publications</a></li>
+          <li><a href="https://aquaresima.github.io/pages/science-communication.html">Outreach</a></li>
+          <li><a href="https://aquaresima.github.io/pages/news.html">News</a></li>
+          <li><a href="https://aquaresima.github.io/pages/teaching.html">Teaching</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <img class="banner" src="https://aquaresima.github.io/images/banner_salpetriere.jpg" width="2000" height="672" alt="">
+
+  <div class="wrap layout">
+    <main id="main" class="column">
+<h1>Research</h1>
+<p>My research develops biophysically grounded models of cortical circuits to understand how neurons and networks implement computation. The work spans three interconnected themes: dendritic integration and nonlinear single-cell dynamics, synaptic plasticity and memory formation, and the functional specialization of cortical cell types. My earlier projects, described below, focus on the auditory cortex and spoken language; I now work on biophysical models of the visual cortex.</p>
+<details class="project" id="auditory-cortex" name="projects">
+<summary>
+<h2>Spectrotemporal Transformations in the Auditory Cortex</h2>
+</summary>
+<p>In mice, the auditory cortex is necessary to process complex sounds, turning subcortical temporal codes into flexible <a href="https://www.science.org/doi/10.1126/sciadv.adr6214">cortical population codes</a>. Its challenge is to integrate information over time to activate the right representations. <a href="https://elifesciences.org/articles/53151">Previous work</a> has identified network properties that support this computation. Sound identity is also accessible during offset responses, pronounced bursts of population activity following sound termination. However, the biophysical mechanisms supporting offset responses remain unclear.</p>
+<p>I investigated them by constraining biophysical spiking networks of pyramidal, PV, and SST cells to the functions and statistics of the auditory cortex at the same time. The networks receive spike trains recorded in the mouse thalamus (medial geniculate body, MGB) during passive listening to 88 sounds, and a multi-objective optimizer (MOTPE) tunes 37 parameters against six objectives. No solution wins on all of them: the solutions spread along a Pareto front, which I segmented into three regimes. The main trade-off is between decoding capacity and stable, low-firing representations. Strong, adapting thalamic input in feedforward-dominated networks yields the most information-rich offset response, whereas recurrent connectivity is necessary to integrate this information into time-stable representations. I hypothesize that cellular and synaptic heterogeneity allows the auditory cortex to reconcile these two requirements.</p>
+<div style="display:flex; flex-wrap:wrap; gap:1.2em; align-items:center; margin:1em 0;">
+<img src="../images/abstract_spectrotemporal_ac.png" loading="lazy" alt="Data-optimized auditory cortex networks" style="flex:0 1 65%; min-width:240px; max-width:65%; height:auto;">
+<p style="flex:1 1 160px; margin:0; font-size:0.85em;"><strong>Figure 1:</strong> (a) Auditory inputs: pure tones at 60, 70, and 80 dB, and amplitude-modulated (AM) and frequency-modulated (FM) sounds. (b) Biophysical network with tonotopic thalamic projections and recurrent connectivity among pyramidal cells, PV and SST interneurons; spikes are convolved with a calcium filter for comparison with imaging data. (c) Electrophysiology and calcium imaging recordings provide the experimental constraints. (d) A Bayesian MOTPE optimizer updates the parameters to satisfy six objectives: onset-offset similarity, sound recognition, model-data representational similarity, sound response, firing irregularity, and firing-rate distribution.</p>
+</div>
+</details>
+<details class="project" id="working-memory" name="projects">
+<summary>
+<h2>Neuronal and Network Mechanisms of Auditory Working Memory</h2>
+</summary>
+<p>Computational and experimental studies indicate that auditory working memory (WM) depends on the coordination of cortical network dynamics and single-cell physiological properties. However, how these mechanisms interact during the encoding, maintenance, and retrieval of cued memories remains largely unknown.</p>
+<p>The project, supported by the Pasteur-Roux-Cantarini fellowship, aims to establish the role of cellular- and network-level processes in maintaining short-term memories. It combines <a href="https://juliasnn.github.io/SpikingNeuralNetworks.jl">biophysical network models</a> with <a href="https://doi.org/10.1016/j.neuron.2019.09.043">calcium and voltage imaging recordings</a>.</p>
+<p><img alt="Four working memory models and the biological constraints of the biophysical network" loading="lazy" src="../images/abstract_working_memory.jpg" title="Auditory WM">
+Figure 2: (A) Four simplified WM models to be compared during the project. (B) Biological constraints of cortical circuitry implemented in the biophysical network.</p>
+</details>
+<details class="project" id="juliasnn" name="projects">
+<summary>
+<h2>Performant Spiking Neural Network Simulator in Julia</h2>
+</summary>
+<p><a href="https://juliasnn.github.io/SpikingNeuralNetworks.jl">JuliaSNN</a> is a library for simulating biophysical network models. It offers:</p>
+<ul>
+<li>quick, modular, and flexible setup of complex biophysical models;</li>
+<li>a rich model library and easy implementation of custom models;</li>
+<li>high performance and native multi-threading, on laptops and clusters alike;</li>
+<li>easy access to model variables and parameters, and saving, loading, and rerunning of arbitrarily complex networks.</li>
+</ul>
+<p>SpikingNeuralNetworks.jl is part of the JuliaSNN ecosystem, which also offers SNNPlots to plot model recordings and SNNUtils for stimulation protocols and analysis.</p>
+</details>
+<details class="project" id="sequence-memory" name="projects">
+<summary>
+<h2>Dendritic Integration and Hetero-Associative Memories</h2>
+</summary>
+<p>In recent work, we showed that biological networks can detect sequences of brief, transient stimuli thanks to dendritic properties (<a href="https://www.biorxiv.org/content/10.1101/2023.09.26.559322v2.full.pdf+html">Dendrites support formation and reactivation of sequential memories through Hebbian plasticity</a>, 2023). The model forms hetero-associative memories, as asymmetric synaptic engrams linking low-level and high-level cell assemblies. This synaptic structure is necessary and sufficient for word assemblies to activate when the correct sequence of low-level features is presented.</p>
+<p><img alt="Tripod network model of word recognition" loading="lazy" src="../images/abstract_tripod_network.jpg" title="Dendritic integration model">
+Figure 3: (A) Tripod network with its connectivity patterns, receptor timescales, and membrane dynamics. (B) Words and phonemes target overlapping assemblies. (C) Word-recognition score of networks with point neurons and Tripod neurons. (D) Performance loss after modulation of dendritic nonlinearity and inhibitory STDP (iSTDP).</p>
+</details>
+<details class="project" id="dendrites" name="projects">
+<summary>
+<h2>Dendrites Support Temporal Computations and Account for Physiological States</h2>
+</summary>
+<p>My PhD research focused on the dynamics of neuronal models that include reduced dendritic compartments. We have shown that such models:</p>
+<ul>
+<li>have <a href="https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP283399">richer computational capacities</a>, including the ability to carry a trace of the inputs' temporal structure over hundreds of milliseconds;</li>
+<li>exhibit membrane bistability in response to small input fluctuations, coordinating <a href="https://doi.org/10.1523/JNEUROSCI.1701-24.2025">Up-Down states across cellular and network levels</a>.</li>
+</ul>
+</details>
+<script>
+(function () {
+  // Open the project named in the address, so links from the home page land on it
+  function openLinked() {
+    var project = document.getElementById(location.hash.slice(1));
+    if (project && project.matches("details.project")) {
+      project.open = true;
+      project.scrollIntoView();
+    }
+  }
+  var projects = document.querySelectorAll("details.project");
+  projects.forEach(function (project) {
+    project.addEventListener("toggle", function () {
+      if (!project.open) return;
+      // Older browsers ignore the shared name, so close the others here too
+      projects.forEach(function (other) {
+        if (other !== project) other.open = false;
+      });
+      // Closing a long project above can push this one out of view
+      if (project.getBoundingClientRect().top < 0) project.scrollIntoView();
+    });
+  });
+  window.addEventListener("hashchange", openLinked);
+  openLinked();
+})();
+</script>
+    </main>
+
+    <aside class="profile" aria-label="Profile">
+      <img src="https://aquaresima.github.io/images/profile_bw.png" width="480" height="480" alt="Portrait of Alessio Quaresima">
+      <div>
+        <p class="profile-name">Alessio Quaresima</p>
+        <p class="profile-role">Maître de conférences, Life Sciences, Sorbonne Université</p>
+        <p class="profile-role">P.I., Bacci Lab, Paris Brain Institute (ICM)</p>
+        <ul>
+          <li id="profile-email" hidden></li>
+          <li><a href="https://orcid.org/0000-0001-6963-5512">ORCID</a></li>
+          <li><a href="https://github.com/aquaresima">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/alessio-quaresima-8a0024200/">LinkedIn</a></li>
+          <li><a href="https://juliasnn.github.io/SpikingNeuralNetworks.jl/dev">JuliaSNN</a></li>
+          <li><a href="https://bsky.app/profile/bluedebris.bsky.social">Bluesky</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+  <script>
+  (function () {
+    // Address assembled in the browser, so it never appears in the page source
+    var item = document.getElementById("profile-email");
+    var link = document.createElement("a");
+    link.href = "mail" + "to:" + ["alessio", "quaresima"].join(".") + String.fromCharCode(64) + ["icm-institute", "org"].join(".");
+    link.textContent = "Email";
+    item.appendChild(link);
+    item.hidden = false;
+  })();
+  </script>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="column">
+        <p>Content licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>
+      </div>
+    </div>
+  </footer>
+  <script data-goatcounter="https://aquaresima.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
