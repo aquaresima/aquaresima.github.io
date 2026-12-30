@@ -32,7 +32,7 @@ PAGE_ORDER_BY = 'page_order'
 
 # Blogroll
 # Portrait in the profile column (square image inside content/images)
-PROFILE_IMAGE = "images/profile_bw.png"
+PROFILE_IMAGE = "images/profile_portrait.jpg"
 
 # Lines under the name in the profile column
 PROFILE_ROLE = (
